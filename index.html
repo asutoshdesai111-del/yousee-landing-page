@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>YOUSEE | Watch, Discover, Grow</title>
+    <meta
+      name="description"
+      content="A modern YouTube-inspired landing page for YOUSEE."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Toggle dark mode">🌙</button>
+
+    <div class="page-shell">
+      <aside class="sidebar">
+        <a class="logo" href="#"><span class="brand-mark">⚡</span> YOUSEE</a>
+        <button class="menu-btn" type="button" aria-label="Open menu">☰</button>
+
+        <nav class="sidebar-nav">
+          <a class="active" href="#">Home</a>
+          <a href="#">Shorts</a>
+          <a href="#">Subscriptions</a>
+          <a href="#">Library</a>
+        </nav>
+
+        <div class="sidebar-card">
+          <h3>Start streaming</h3>
+          <p>Upload your first video and connect with your audience.</p>
+          <a class="btn btn-primary" href="#signup">Create</a>
+        </div>
+      </aside>
+
+      <div class="content-area">
+        <header class="navbar">
+          <a class="logo mobile-logo" href="#"><span class="brand-mark">⚡</span> YOUSEE</a>
+          <div class="search-box">Search videos, creators, or topics</div>
+          <div class="nav-actions">
+            <a href="#features">Features</a>
+            <a href="#trending">Trending</a>
+            <a href="#signup">Join</a>
+          </div>
+          <button class="menu-btn mobile-menu" type="button" aria-label="Open menu">☰</button>
+        </header>
+
+        <main>
+          <section class="hero">
+            <div class="hero-copy">
+              <p class="pill">LIVE • NEW EXPERIENCE</p>
+              <h1>Bring your best ideas to a bigger audience.</h1>
+              <p>
+                Discover trending videos, connect with creators, and build a channel that feels
+                as exciting as your content.
+              </p>
+              <div class="hero-actions">
+                <a class="btn btn-primary" href="#signup">Start Watching</a>
+                <a class="btn btn-secondary" href="#trending">Explore Videos</a>
+              </div>
+              <div class="stats">
+                <div><strong>10M+</strong><span>Active viewers</span></div>
+                <div><strong>50K+</strong><span>Creators</span></div>
+                <div><strong>24/7</strong><span>Live updates</span></div>
+              </div>
+            </div>
+
+            <div class="hero-panel" aria-label="Featured content preview">
+              <div class="feature-card main-card">
+                <div class="thumb large-thumb"></div>
+                <div class="card-text">
+                  <h3>Featured Creator Spotlight</h3>
+                  <p>Watch the latest interview with top creators.</p>
+                </div>
+              </div>
+              <div class="feature-card side-card">
+                <div class="thumb small-thumb"></div>
+                <div class="card-text">
+                  <h3>Live Chat Room</h3>
+                  <p>Join the conversation while it happens.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="player-section">
+            <div class="player-card">
+              <div class="player-screen"></div>
+              <div class="player-info">
+                <p class="pill">NOW PLAYING</p>
+                <h3>Build a channel that feels alive</h3>
+                <p>
+                  Watch the latest demo and discover how YOUSEE turns every upload into a lively
+                  community experience.
+                </p>
+                <a class="btn btn-primary" href="#">Watch Demo</a>
+              </div>
+            </div>
+          </section>
+
+          <section class="category-strip" aria-label="Popular categories">
+            <a href="#">Music</a>
+            <a href="#">Gaming</a>
+            <a href="#">Education</a>
+            <a href="#">Tech</a>
+            <a href="#">Lifestyle</a>
+          </section>
+
+          <section id="trending" class="video-section">
+            <div class="section-heading">
+              <p class="pill">TRENDING NOW</p>
+              <h2>What people are watching right now</h2>
+            </div>
+
+            <div class="video-grid">
+              <article class="video-card">
+                <div class="thumb thumb-one"></div>
+                <h3>Fast Build Tips</h3>
+                <p>Learn quick workflows and launch faster.</p>
+              </article>
+              <article class="video-card">
+                <div class="thumb thumb-two"></div>
+                <h3>Creator Stories</h3>
+                <p>Real stories from builders growing their audience.</p>
+              </article>
+              <article class="video-card">
+                <div class="thumb thumb-three"></div>
+                <h3>Live Product Demos</h3>
+                <p>See new tools and updates in action.</p>
+              </article>
+            </div>
+          </section>
+
+          <section id="features" class="features-section">
+            <div class="section-heading">
+              <p class="pill">WHY CHOOSE YOUSEE</p>
+              <h2>Built for creators, viewers, and growing communities</h2>
+            </div>
+
+            <div class="feature-grid">
+              <article class="info-card">
+                <h3>Personalized Discovery</h3>
+                <p>Recommend the right content at the right time to keep audiences engaged.</p>
+              </article>
+              <article class="info-card">
+                <h3>Fast Channel Growth</h3>
+                <p>Use built-in promotion, analytics, and live interaction tools to grow consistently.</p>
+              </article>
+              <article class="info-card">
+                <h3>Community-first Design</h3>
+                <p>Turn casual viewers into loyal subscribers with real conversations and feedback loops.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="testimonial-section">
+            <div class="testimonial-card">
+              <p class="quote">“YOUSEE helped us turn our content into a real community experience in just a few days.”</p>
+              <div class="author">
+                <strong>Mina R.</strong>
+                <span>Creative Director</span>
+              </div>
+            </div>
+          </section>
+
+          <section id="signup" class="cta-banner">
+            <h2>Ready to launch your own channel?</h2>
+            <p>Create your account and start sharing your next big idea.</p>
+            <a class="btn btn-primary" href="#">Join YOUSEE</a>
+          </section>
+        </main>
+
+        <footer class="site-footer">
+          <div>
+            <a class="logo" href="#"><span class="brand-mark">⚡</span> YOUSEE</a>
+            <p>Build, discover, and share content at scale.</p>
+            <p class="copyright">© 2026 Made by Ashu Desai</p>
+          </div>
+          <div class="footer-links">
+            <a href="#">About</a>
+            <a href="#">Creators</a>
+            <a href="#">Support</a>
+          </div>
+        </footer>
+      </div>
+    </div>
+  </body>
+</html>
